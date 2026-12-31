@@ -6,6 +6,10 @@
 
 **Merged pull requests:**
 
+- Stop Release Drafter running on Dependabot and Renovate branch pushes [\#62](https://github.com/buluma/ansible-role-kibana/pull/62) ([buluma](https://github.com/buluma))
+- chore\(deps\): bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 [\#60](https://github.com/buluma/ansible-role-kibana/pull/60) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump ansible/ansible-lint from 26.11.0 to 26.11.1 [\#59](https://github.com/buluma/ansible-role-kibana/pull/59) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Update CHANGELOG.md [\#58](https://github.com/buluma/ansible-role-kibana/pull/58) ([github-actions[bot]](https://github.com/apps/github-actions))
 - Regenerate files with ansible-generator [\#57](https://github.com/buluma/ansible-role-kibana/pull/57) ([buluma](https://github.com/buluma))
 
 ## [26.11.0](https://github.com/buluma/ansible-role-kibana/tree/26.11.0) (2026-11-22)
